@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.next/
+.DS_Store
+.playwright-mcp/
+# Admin app build output
+admin/.next/
+admin/node_modules/
+# Demo state from curl demos
+/tmp/zoho_demo_state.json
+# Build artifacts
+*.tsbuildinfo
+
+# Claude-generated plans / memory (local-only)
+.claude/plans/
